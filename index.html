@@ -44,7 +44,15 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
   />
+  <noscript>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </noscript>
   <link rel="stylesheet" href="css/styles.css" />
 
   <!-- Local Business & Taxi Service Schema -->
@@ -173,7 +181,13 @@
     <div class="container">
       <div class="nav-wrap">
         <a href="#top" class="brand">
-          <img src="images/logo.jpeg" alt="Ditya Tours & Travels Logo" class="brand-logo" width="54" height="54" />
+          <img
+            src="/.netlify/images?url=/images/logo.jpeg&w=120&h=120&fit=cover&q=80"
+            alt="Ditya Tours & Travels Logo"
+            class="brand-logo"
+            width="54"
+            height="54"
+          />
           <div class="brand-text">
             <span class="brand-name">Ditya Tours &amp; Travels</span>
             <span class="brand-tagline">Travel Easy, Travel Happy!</span>
@@ -222,9 +236,15 @@
     <!-- Hero Section -->
     <section class="hero" aria-label="Ditya Tours and Travels Kachchh Hero">
       <img
-        src="images/rann-utsav-hero.jpg"
+        src="/.netlify/images?url=/images/rann-utsav-hero.jpg&w=1200&q=75"
+        srcset="/.netlify/images?url=/images/rann-utsav-hero.jpg&w=640&q=75 640w, /.netlify/images?url=/images/rann-utsav-hero.jpg&w=1024&q=75 1024w, /.netlify/images?url=/images/rann-utsav-hero.jpg&w=1440&q=75 1440w"
+        sizes="100vw"
         alt="White Rann of Kutch at sunset during Rann Utsav with Kutchi tents and tourist SUV"
         class="hero-bg"
+        width="1440"
+        height="810"
+        fetchpriority="high"
+        decoding="async"
       />
       <div class="hero-overlay" aria-hidden="true"></div>
 
@@ -427,9 +447,12 @@
           <article class="dest-card">
             <div class="dest-media">
               <img
-                src="images/rann-utsav-hero.jpg"
+                src="/.netlify/images?url=/images/rann-utsav-hero.jpg&w=640&h=400&fit=cover&q=75"
                 alt="Rann Utsav Tent City and White Rann of Kutch sunset taxi tour"
+                width="640"
+                height="400"
                 loading="lazy"
+                decoding="async"
               />
               <span class="dest-badge">Most Popular &bull; Rann Utsav</span>
             </div>
@@ -460,9 +483,12 @@
           <article class="dest-card">
             <div class="dest-media">
               <img
-                src="images/road-to-heaven-kutch.jpg"
+                src="/.netlify/images?url=/images/road-to-heaven-kutch.jpg&w=640&h=400&fit=cover&q=75"
                 alt="Road to Heaven highway across Lake Khadir to Dholavira in Kutch Gujarat"
+                width="640"
+                height="400"
                 loading="lazy"
+                decoding="async"
               />
               <span class="dest-badge">UNESCO Heritage Route</span>
             </div>
@@ -493,9 +519,12 @@
           <article class="dest-card">
             <div class="dest-media">
               <img
-                src="images/mandvi-kutch.jpg"
+                src="/.netlify/images?url=/images/mandvi-kutch.jpg&w=640&h=400&fit=cover&q=75"
                 alt="Vijay Vilas Palace and Mandvi Beach in Kachchh Gujarat"
+                width="640"
+                height="400"
                 loading="lazy"
+                decoding="async"
               />
               <span class="dest-badge">Heritage &amp; Coast</span>
             </div>
@@ -609,9 +638,12 @@
           <article class="fleet-card">
             <div class="fleet-photo">
               <img
-                src="images/2.jpeg"
+                src="/.netlify/images?url=/images/2.jpeg&w=600&h=450&fit=cover&q=75"
                 alt="Ditya Tours and Travels White Maruti Suzuki Ertiga 7-Seater Taxi GJ12CV1675"
+                width="600"
+                height="450"
                 loading="lazy"
+                decoding="async"
               />
               <span class="fleet-tag">6+1 Seater AC MPV</span>
             </div>
@@ -636,9 +668,12 @@
           <article class="fleet-card">
             <div class="fleet-photo">
               <img
-                src="images/12.jpeg"
+                src="/.netlify/images?url=/images/12.jpeg&w=600&h=450&fit=cover&q=75"
                 alt="Ditya Tours and Travels White Maruti Suzuki Dzire Tour S Sedan GJ12CT7606 at Kutch Temple"
+                width="600"
+                height="450"
                 loading="lazy"
+                decoding="async"
               />
               <span class="fleet-tag">4+1 Seater AC Sedan</span>
             </div>
@@ -663,9 +698,12 @@
           <article class="fleet-card">
             <div class="fleet-photo">
               <img
-                src="images/9.jpeg"
+                src="/.netlify/images?url=/images/9.jpeg&w=600&h=450&fit=cover&q=75"
                 alt="Ditya Tours and Travels White Maruti Suzuki WagonR Hatchback GJ12FF3621 for Taxi and Self-Drive in Kutch"
+                width="600"
+                height="450"
                 loading="lazy"
+                decoding="async"
               />
               <span class="fleet-tag">4+1 Seater &bull; Taxi &amp; Self-Drive</span>
             </div>
@@ -706,22 +744,64 @@
           <h3>More Photos from Our Kachchh Fleet</h3>
           <div class="gallery-strip">
             <div class="gallery-item">
-              <img src="images/6.jpeg" alt="Ditya Tours Ertiga front view in Bhuj" loading="lazy" />
+              <img
+                src="/.netlify/images?url=/images/6.jpeg&w=360&h=360&fit=cover&q=75"
+                alt="Ditya Tours Ertiga front view in Bhuj"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <div class="gallery-item">
-              <img src="images/3.jpeg" alt="Ditya Tours night taxi service Ertiga GJ12CV1675" loading="lazy" />
+              <img
+                src="/.netlify/images?url=/images/3.jpeg&w=360&h=360&fit=cover&q=75"
+                alt="Ditya Tours night taxi service Ertiga GJ12CV1675"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <div class="gallery-item">
-              <img src="images/10.jpeg" alt="Ditya Tours Ertiga and WagonR fleet front view" loading="lazy" />
+              <img
+                src="/.netlify/images?url=/images/10.jpeg&w=360&h=360&fit=cover&q=75"
+                alt="Ditya Tours Ertiga and WagonR fleet front view"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <div class="gallery-item">
-              <img src="images/5.jpeg" alt="Ditya Tours Ertiga parked outside heritage building" loading="lazy" />
+              <img
+                src="/.netlify/images?url=/images/5.jpeg&w=360&h=360&fit=cover&q=75"
+                alt="Ditya Tours Ertiga parked outside heritage building"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <div class="gallery-item">
-              <img src="images/1.jpeg" alt="Ditya Tours Ertiga rear view with yellow commercial plate" loading="lazy" />
+              <img
+                src="/.netlify/images?url=/images/1.jpeg&w=360&h=360&fit=cover&q=75"
+                alt="Ditya Tours Ertiga rear view with yellow commercial plate"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <div class="gallery-item">
-              <img src="images/11.jpeg" alt="Ditya Tours fleet ready for Kachchh and Gujarat trips" loading="lazy" />
+              <img
+                src="/.netlify/images?url=/images/11.jpeg&w=360&h=360&fit=cover&q=75"
+                alt="Ditya Tours fleet ready for Kachchh and Gujarat trips"
+                width="360"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           </div>
         </div>
@@ -1031,7 +1111,14 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img src="images/logo.jpeg" alt="Ditya Tours and Travels" width="48" height="48" />
+            <img
+              src="/.netlify/images?url=/images/logo.jpeg&w=120&h=120&fit=cover&q=80"
+              alt="Ditya Tours and Travels"
+              width="48"
+              height="48"
+              loading="lazy"
+              decoding="async"
+            />
             <div>
               <strong>Ditya Tours &amp; Travels</strong>
               <span style="font-size: 0.8rem; color: #fde68a;">Travel Easy, Travel Happy!</span>
