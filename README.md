@@ -2,7 +2,7 @@
 
 Static business website for **Ditya Tours & Travels** — reliable, comfortable, and affordable taxi services across **Kachchh (Kutch), Rann Utsav, and Gujarat**.
 
-- **Phone / WhatsApp:** `070164 83748`
+- **Phone / WhatsApp:** `+91 70164 83748`
 - **Hosting:** Netlify (zero-build static deployment)
 - **Inquiry Capture:** Netlify Forms (`cab-inquiry`) + direct WhatsApp / Click-to-Call CTAs
 
