@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ditya-tours-and-travels.netlify.app/sitemap.xml
